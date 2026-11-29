@@ -1,7 +1,7 @@
 {
   "rpc": {
-    "latencyMs": 275,
-    "blockNumber": 125588684,
+    "latencyMs": 268,
+    "blockNumber": 125873884,
     "level": "normal",
     "endpoint": "https://rpc.mainnet.chain.robinhood.com"
   },
@@ -11,14 +11,14 @@
     "stack": "Arbitrum Orbit"
   },
   "stats": {
-    "txPerMin": 2520,
-    "activeWallets": 29,
+    "txPerMin": 2160,
+    "activeWallets": 47,
     "contractDeploys": 0,
     "avgTxPerBlock": 4,
     "avgBlockTimeSec": 1,
-    "baseFeeGwei": 0.02,
+    "baseFeeGwei": 0.0201,
     "windowBlocks": 20
   },
-  "timestamp": "2026-11-29T07:36:09.520Z",
+  "timestamp": "2026-11-29T16:28:42.981Z",
   "note": "Updated every 5 minutes via GitHub Actions. For real-time data call the RPC directly."
 }
